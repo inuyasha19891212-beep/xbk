@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>續保管家</title>
+<meta name="apple-mobile-web-app-title" content="續保管家">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" sizes="180x180" href="https://lh3.googleusercontent.com/d/171f8KSwsTLBYsQEs8gjU0Gb1-9GZYRgD=s180">
+<link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/d/171f8KSwsTLBYsQEs8gjU0Gb1-9GZYRgD=s192">
+<style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fbf6ee;font-family:-apple-system,sans-serif;color:#12443f;text-align:center;padding:24px;box-sizing:border-box}img{width:110px;height:110px;border-radius:24px}h1{font-size:24px;margin:14px 0 6px}.box{background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;font-size:15px;line-height:1.8;text-align:left;box-shadow:0 3px 10px rgba(0,0,0,.06)}a.go{display:inline-block;background:#1f8f7e;color:#fff;text-decoration:none;padding:12px 26px;border-radius:999px;font-weight:700}#ios{display:none}</style>
+</head>
+<body>
+<img src="https://lh3.googleusercontent.com/d/171f8KSwsTLBYsQEs8gjU0Gb1-9GZYRgD=s240" alt="">
+<h1>續保管家</h1>
+<div id="ios"><div class="box">📱 iPhone 加到主畫面：<br>1. 點下方的「分享」按鈕<br>2. 往下滑，點「加入主畫面」<br>3. 按右上角「新增」</div></div>
+<p id="msg">正在開啟續保管家…</p>
+<a class="go" id="go" href="https://script.google.com/macros/s/AKfycbwTJjPVH5Qf6GbJiSHShVqWA_7x0RT7TFboNN8EEvcZz7FQaHr1Nq8e0j06MgUjNxe55g/exec">進入續保管家</a>
+<script>
+var u="https://script.google.com/macros/s/AKfycbwTJjPVH5Qf6GbJiSHShVqWA_7x0RT7TFboNN8EEvcZz7FQaHr1Nq8e0j06MgUjNxe55g/exec"+(location.search||"");document.getElementById("go").href=u;
+var ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+var app=navigator.standalone||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
+if(ios&&!app){document.getElementById("ios").style.display="block";document.getElementById("msg").style.display="none";}
+else{setTimeout(function(){location.replace(u)},300);}
+</script>
+</body>
+</html>
